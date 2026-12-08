@@ -1,0 +1,15 @@
+c2s 練習模擬器（App 版）
+
+這個資料夾就是整個 App。放到任何 https 網址（例如 GitHub Pages），
+用 iPhone/iPad 的 Safari 打開，再按「分享 → 加入主畫面」，就會變成一個全螢幕的 App。
+
+檔案：
+  index.html            遊戲本體
+  manifest.webmanifest  App 名稱、圖示、全螢幕設定
+  sw.js                 讓 App 沒網路也能開
+  icon-*.png            主畫面圖示
+
+譜面和音檔不要放進這個資料夾，在 App 裡用「選擇譜面檔／選擇音檔」匯入即可，
+它們只會存在你自己的裝置上。
+
+更新：用新版檔案覆蓋網址上的舊檔案，App 下次有網路時打開就會更新。
